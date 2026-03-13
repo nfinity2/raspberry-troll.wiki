@@ -1,4 +1,4 @@
-## Ülesanne 2 — Võrgutestimise käsk `ping`
+## Ülesanne 2
 
 **Mida tehti:**
 Kasutasin ping commandi
