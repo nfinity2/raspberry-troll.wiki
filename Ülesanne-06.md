@@ -55,8 +55,7 @@ ls -la ~/oigused
 ><img width="670" height="479" alt="yl06 7" src="https://github.com/user-attachments/assets/b2378c60-9394-4c7d-955d-1f91c62eed8f" /> 0777 järel kaust fully accessible, fail kustutatud successfully
 
 **Tulemus:**
-Sain edukalt Linux permission süsteemi. sümboolse (`go-rwx`, `u-r`)
-ja numbrilise (`640`, `770`, `0777`) mõlemad töötasid õigesti.
+Sain teada kuidas kasutada sümboolse (`go-rwx`, `u-r`)
+ja numbrilise (`640`, `770`, `0777`) chmod mõlemad töötasid õigesti.
 Root saab alati faili lugeda, tavauser sai
-Permission denied. chmod 0777 järel omanik sai kausta sisu näha,
-sinna siseneda ja faili kustutada.
+Permission denied. chmod 0777 järel omanik sai kausta sisu näha, sinna siseneda ja faili kustutada.
