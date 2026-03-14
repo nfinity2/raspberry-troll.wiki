@@ -5,7 +5,7 @@ Tegin kataloogi `oigused`, genereerisin sinna faili `who` commandiga,
 muutsin file permissione chmod-iga ja kontrollisin erinevate useri õigusi.
 
 **Miks tehti:**
-Kasutasime chmod et teada saada mis see on ja kuidas seda kasutada
+Kasutasin chmod et teada saada mis see on ja kuidas seda kasutada
 chmod on tööriist millega saad vahetada kas filei voi directory õigusi kasutades numbritega või tähtedega
 
 **commandid:**
