@@ -37,8 +37,8 @@ journalctl | grep "kasutaja1"
 
 **Tulemus:**
 Tegin 3 kasutajat UID-dega 1001-1003, renameisin grupi
-harjutus5 > harj5, lisasin kõik kasutajad sinna journalctl
-vaatasin, et kasutaja1 login õnnestus
+harjutus5 > harj5, lisasin kõik kasutajad sinna, journalctl
+vaatasin et kasutaja1 login õnnestus
 
 <img width="1242" height="593" alt="yl05" src="https://github.com/user-attachments/assets/d8312abb-c199-4812-b4e8-c4f3aa00ffcd" />
 
