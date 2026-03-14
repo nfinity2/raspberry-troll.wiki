@@ -3,8 +3,8 @@
 **Mida tehti:**
 Tegin 3 kasutajat (kasutaja1, kasutaja2, kasutaja3) koos paroolidega
 logisin sisse kasutaja1-ga, lõin grupi "harjutus5", lisasin kõik
-kasutajad sinna, renamisin grupi "harj5"-ks ja kontrollisin
-logisid journalctl-iga.
+kasutajad sinna, renamisin grupi "harj5"
+
 
 **Miks tehti:**
 Kuidas teha kasutajaid, kuidas panna neid gruppi ja anda erinevaid õigusi
