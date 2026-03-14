@@ -7,7 +7,7 @@ kasutajad sinna, renamisin grupi "harj5"
 
 
 **Miks tehti:**
-Kuidas teha kasutajaid, kuidas panna neid gruppi ja anda erinevaid õigusi
+Saada aru kuidas teha kasutajaid, kuidas panna neid gruppi ja anda erinevaid õigusi kuidas gruppi nime vahetada jne
 
 **commandid:**
 sudo groupadd harjutus5
