@@ -5,9 +5,7 @@ Kasutasin grep commandi et leida kõik sudo read, sort ja viia see file Document
 Avasin faili nanos et lisada sinna oma nimi ja kuupäev ja peale seda kasutasin cat commandi et näha filei sisu
 
 **Miks tehti:**
-Vaja oli kasutada grep ja mida see teeb
-Kuidas nano kasutada
-Kuidas ja mis asi on cat command
+Vaja oli kasutada grep et leida ~/.bash_history mille sees oli kõik mu sudo commandid
 
 **commandid:**
 
