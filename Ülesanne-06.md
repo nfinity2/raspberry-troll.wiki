@@ -1,4 +1,4 @@
-## Ülesanne 6 — File Permissions ja Õiguste Haldus
+## Ülesanne 6
 
 **Mida tehti:**
 Tegin kataloogi `oigused`, genereerisin sinna faili `who` commandiga,
