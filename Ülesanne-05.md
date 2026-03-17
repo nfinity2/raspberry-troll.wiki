@@ -3,7 +3,7 @@
 **Mida tehti:**
 Tegin 3 kasutajat (kasutaja1, kasutaja2, kasutaja3) koos paroolidega
 logisin sisse kasutaja1-ga, lõin grupi "harjutus5", lisasin kõik
-kasutajad sinna, renamisin grupi "harj5"
+kasutajad sinna, renameisin grupi "harj5"
 
 
 **Miks tehti:**
